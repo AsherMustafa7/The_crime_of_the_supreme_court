@@ -1,0 +1,9 @@
+venv/
+data/
+outputs/
+aw_texts/
+shape/
+*.csv
+*.json
+__pycache__/
+*.env
